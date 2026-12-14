@@ -2,7 +2,7 @@ name: Ownership regression
 
 on:
   push:
-    branches: [master, miyako-application-icon-ownership]
+    branches: [main, miyako-application-icon-ownership]
     paths:
       - '4DPlugin.cpp'
       - '4DPlugin.h'
